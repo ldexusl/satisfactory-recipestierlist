@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tier List de Recetas Alternativas en Satisfactory</title>
+    <style>
+        .tables-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: nowrap; /* Fuerza side-by-side sin wrap */
+            gap: 10px;
+            overflow-x: auto; /* Scroll horizontal si no cabe */
+            width: 100%;
+        }
+        table { 
+            border-collapse: collapse; 
+            width: 500px; /* Ajustado para nueva columna */
+            margin: 0 5px; 
+            flex-shrink: 0; /* Evita que se encoja */
+        }
+        th, td { 
+            border: 1px solid #ddd; 
+            padding: 3px; 
+            text-align: center; 
+            font-size: 18px; /* Reducido para espacio */
+        }
+        th { background-color: #f2f2f2; }
+        .tier-col { width: 40px; }
+        .recipe-col { width: 200px; }
+        .icon-col { width: 120px; text-align: center; }
+        .sub-col { width: 140px; text-align: center; }
+        img.product { width: 48px; height: 48px; } /* Iconos producto */
+        img.sub { width: 32px; height: 32px; margin: 0 2px; } /* Iconos subproductos diminutos */
+        h2 { 
+            text-align: center; 
+            color: #333; 
+            width: 500px; 
+            margin: 0 auto 5px; 
+            font-size: 18px;
+        }
+        @media (max-width: 1600px) {
+            .tables-container { flex-direction: column; align-items: center; } /* Stack en pantallas pequeñas */
+        }
+		body {
+			background-color: #a3a0a0
+		}
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center;">Satisfactory Alternate Recipes Tier List</h1>
+
+    <div class="tables-container">
+        <div>
+            <h2>Table 1: Milestone 0-4 (Early-Mid: Basics and Steel)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th class="tier-col">Tier</th>
+                        <th class="recipe-col">Alternate Recipes</th>
+                        <th class="sub-col">Sub Products</th>
+                        <th class="icon-col">Product</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="tier-col">S</td><td class="recipe-col">Solid Steel Ingot</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Iron_Ingot.png" class="sub" alt="Iron Ingot" /> <img src="https://satisfactory.wiki.gg/images/Coal.png" class="sub" alt="Coal" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Steel_Ingot.png" class="product" alt="Steel Ingot" /></td></tr>
+                    <tr><td class="tier-col">A</td><td class="recipe-col">Pure Copper Ingot</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Copper_Ore.png" class="sub" alt="Copper Ore" /> <img src="https://satisfactory.wiki.gg/images/Water.png" class="sub" alt="Water" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Copper_Ingot.png" class="product" alt="Copper Ingot" /></td></tr>
+                    <tr><td class="tier-col">A</td><td class="recipe-col">Steel Rotor</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Steel_Pipe.png" class="sub" alt="Steel Pipe" /> <img src="https://satisfactory.wiki.gg/images/Wire.png" class="sub" alt="Wire" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Rotor.png" class="product" alt="Rotor" /></td></tr>
+                    <tr><td class="tier-col">A</td><td class="recipe-col">Automated Speed Wiring</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Stator.png" class="sub" alt="Stator" /> <img src="https://satisfactory.wiki.gg/images/Wire.png" class="sub" alt="Wire" /> <img src="https://satisfactory.wiki.gg/images/High-Speed_Connector.png" class="sub" alt="High-Speed Connector" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Automated_Wiring.png" class="product" alt="Automated Wiring" /></td></tr>
+                    <tr><td class="tier-col">B</td><td class="recipe-col">Pure Iron Ingot</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Iron_Ore.png" class="sub" alt="Iron Ore" /> <img src="https://satisfactory.wiki.gg/images/Water.png" class="sub" alt="Water" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Iron_Ingot.png" class="product" alt="Iron Ingot" /></td></tr>
+                    <tr><td class="tier-col">B</td><td class="recipe-col">Molded Steel Pipe</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Steel_Ingot.png" class="sub" alt="Steel Ingot" /> <img src="https://satisfactory.wiki.gg/images/Concrete.png" class="sub" alt="Concrete" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Steel_Pipe.png" class="product" alt="Steel Pipe" /></td></tr>
+                    <tr><td class="tier-col">B</td><td class="recipe-col">Copper Alloy Ingot</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Copper_Ore.png" class="sub" alt="Copper Ore" /> <img src="https://satisfactory.wiki.gg/images/Iron_Ore.png" class="sub" alt="Iron Ore" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Copper_Ingot.png" class="product" alt="Copper Ingot" /></td></tr>
+                    <tr><td class="tier-col">C</td><td class="recipe-col">Steel Rod</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Steel_Ingot.png" class="sub" alt="Steel Ingot" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Iron_Rod.png" class="product" alt="Iron Rod" /></td></tr>
+                    <tr><td class="tier-col">C</td><td class="recipe-col">Rigor Motor</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Rotor.png" class="sub" alt="Rotor" /> <img src="https://satisfactory.wiki.gg/images/Stator.png" class="sub" alt="Stator" /> <img src="https://satisfactory.wiki.gg/images/Crystal_Oscillator.png" class="sub" alt="Crystal Oscillator" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Motor.png" class="product" alt="Motor" /></td></tr>
+                    <tr><td class="tier-col">D</td><td class="recipe-col">Bolted Frame</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Reinforced_Iron_Plate.png" class="sub" alt="Reinforced Iron Plate" /> <img src="https://satisfactory.wiki.gg/images/Screws.png" class="sub" alt="Screw" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Modular_Frame.png" class="product" alt="Modular Frame" /></td></tr>
+                    <tr><td class="tier-col">D</td><td class="recipe-col">Copper Rotor</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Copper_Sheet.png" class="sub" alt="Copper Sheet" /> <img src="https://satisfactory.wiki.gg/images/Screws.png" class="sub" alt="Screw" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Rotor.png" class="product" alt="Rotor" /></td></tr>
+                    <tr><td class="tier-col">D</td><td class="recipe-col">Steel Screw</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Steel_Beam.png" class="sub" alt="Steel Beam" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Screws.png" class="product" alt="Screw" /></td></tr>
+                    <tr><td class="tier-col">F</td><td class="recipe-col">Bolted Iron Plate</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Iron_Plate.png" class="sub" alt="Iron Plate" /> <img src="https://satisfactory.wiki.gg/images/Screws.png" class="sub" alt="Screw" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Reinforced_Iron_Plate.png" class="product" alt="Reinforced Iron Plate" /></td></tr>
+                    <tr><td class="tier-col">F</td><td class="recipe-col">Biocoal</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Biomass.png" class="sub" alt="Biomass" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Coal.png" class="product" alt="Coal" /></td></tr>
+                    <tr><td class="tier-col">F</td><td class="recipe-col">Charcoal</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Wood.png" class="sub" alt="Wood" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Coal.png" class="product" alt="Coal" /></td></tr>
+                    <tr><td class="tier-col">F</td><td class="recipe-col">Cast Screws</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Iron_Ingot.png" class="sub" alt="Iron Ingot" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Screws.png" class="product" alt="Screw" /></td></tr>
+                    <tr><td class="tier-col">F</td><td class="recipe-col">Quickwire Stator</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Steel_Pipe.png" class="sub" alt="Steel Pipe" /> <img src="https://satisfactory.wiki.gg/images/Quickwire.png" class="sub" alt="Quickwire" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Stator.png" class="product" alt="Stator" /></td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div>
+            <h2>Table 2: Milestone 5-6 (Mid-Game: Oil and Manufacturing)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th class="tier-col">Tier</th>
+                        <th class="recipe-col">Alternate Recipes</th>
+                        <th class="sub-col">Sub Products</th>
+                        <th class="icon-col">Product</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="tier-col">S</td><td class="recipe-col">Heavy Encased Frame</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Modular_Frame.png" class="sub" alt="Modular Frame" /> <img src="https://satisfactory.wiki.gg/images/Encased_Industrial_Beam.png" class="sub" alt="Encased Industrial Beam" /> <img src="https://satisfactory.wiki.gg/images/Steel_Pipe.png" class="sub" alt="Steel Pipe" /> <img src="https://satisfactory.wiki.gg/images/Concrete.png" class="sub" alt="Concrete" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Heavy_Modular_Frame.png" class="product" alt="Heavy Modular Frame" /></td></tr>
+                    <tr><td class="tier-col">S</td><td class="recipe-col">Heavy Oil Residue</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Crude_Oil.png" class="sub" alt="Crude Oil" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Heavy_Oil_Residue.png" class="product" alt="Heavy Oil Residue" /></td></tr>
+                    <tr><td class="tier-col">S</td><td class="recipe-col">Diluted Fuel</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Heavy_Oil_Residue.png" class="sub" alt="Heavy Oil Residue" /> <img src="https://satisfactory.wiki.gg/images/Water.png" class="sub" alt="Water" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Fuel.png" class="product" alt="Fuel" /></td></tr>
+                    <tr><td class="tier-col">S</td><td class="recipe-col">Plastic AI Limiter</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Circuit_Board.png" class="sub" alt="Circuit Board" /> <img src="https://satisfactory.wiki.gg/images/Plastic.png" class="sub" alt="Plastic" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/AI_Limiter.png" class="product" alt="AI Limiter" /></td></tr>
+                    <tr><td class="tier-col">S</td><td class="recipe-col">Nitro Rocket Fuel</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Fuel.png" class="sub" alt="Fuel" /> <img src="https://satisfactory.wiki.gg/images/Nitrogen_Gas.png" class="sub" alt="Nitrogen Gas" /> <img src="https://satisfactory.wiki.gg/images/Sulfur.png" class="sub" alt="Sulfur" /> <img src="https://satisfactory.wiki.gg/images/Coal.png" class="sub" alt="Coal" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Rocket_Fuel.png" class="product" alt="Rocket Fuel" /> <img src="https://satisfactory.wiki.gg/images/Compacted_Coal.png" class="product" alt="Compacted Coal" /></td></tr>
+                    <tr><td class="tier-col">S</td><td class="recipe-col">Tempered Caterium Ingot</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Caterium_Ore.png" class="sub" alt="Caterium Ore" /> <img src="https://satisfactory.wiki.gg/images/Sulfuric_Acid.png" class="sub" alt="Sulfuric Acid" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Caterium_Ingot.png" class="product" alt="Caterium Ingot" /></td></tr>
+                    <tr><td class="tier-col">A</td><td class="recipe-col">Crystal Computer</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Circuit_Board.png" class="sub" alt="Circuit Board" /> <img src="https://satisfactory.wiki.gg/images/Crystal_Oscillator.png" class="sub" alt="Crystal Oscillator" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Computer.png" class="product" alt="Computer" /></td></tr>
+                    <tr><td class="tier-col">A</td><td class="recipe-col">Silicon High-Speed Connector</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Quickwire.png" class="sub" alt="Quickwire" /> <img src="https://satisfactory.wiki.gg/images/Silica.png" class="sub" alt="Silica" /> <img src="https://satisfactory.wiki.gg/images/Circuit_Board.png" class="sub" alt="Circuit Board" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/High-Speed_Connector.png" class="product" alt="High-Speed Connector" /></td></tr>
+                    <tr><td class="tier-col">A</td><td class="recipe-col">Wet Concrete</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Limestone.png" class="sub" alt="Limestone" /> <img src="https://satisfactory.wiki.gg/images/Water.png" class="sub" alt="Water" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Concrete.png" class="product" alt="Concrete" /></td></tr>
+                    <tr><td class="tier-col">A</td><td class="recipe-col">Fine Concrete</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Silica.png" class="sub" alt="Silica" /> <img src="https://satisfactory.wiki.gg/images/Limestone.png" class="sub" alt="Limestone" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Concrete.png" class="product" alt="Concrete" /></td></tr>
+                    <tr><td class="tier-col">A</td><td class="recipe-col">Insulated Crystal Oscillator</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Quartz_Crystal.png" class="sub" alt="Quartz Crystal" /> <img src="https://satisfactory.wiki.gg/images/Rubber.png" class="sub" alt="Rubber" /> <img src="https://satisfactory.wiki.gg/images/AI_Limiter.png" class="sub" alt="AI Limiter" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Crystal_Oscillator.png" class="product" alt="Crystal Oscillator" /></td></tr>
+                    <tr><td class="tier-col">A</td><td class="recipe-col">Caterium Wire</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Caterium_Ingot.png" class="sub" alt="Caterium Ingot" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Wire.png" class="product" alt="Wire" /></td></tr>
+                    <tr><td class="tier-col">A</td><td class="recipe-col">Silicon Circuit Board</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Copper_Sheet.png" class="sub" alt="Copper Sheet" /> <img src="https://satisfactory.wiki.gg/images/Silica.png" class="sub" alt="Silica" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Circuit_Board.png" class="product" alt="Circuit Board" /></td></tr>
+                    <tr><td class="tier-col">B</td><td class="recipe-col">Caterium Circuit Board</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Plastic.png" class="sub" alt="Plastic" /> <img src="https://satisfactory.wiki.gg/images/Quickwire.png" class="sub" alt="Quickwire" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Circuit_Board.png" class="product" alt="Circuit Board" /></td></tr>
+                    <tr><td class="tier-col">B</td><td class="recipe-col">Coke Steel Ingot</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Iron_Ore.png" class="sub" alt="Iron Ore" /> <img src="https://satisfactory.wiki.gg/images/Petroleum_Coke.png" class="sub" alt="Petroleum Coke" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Steel_Ingot.png" class="product" alt="Steel Ingot" /></td></tr>
+                    <tr><td class="tier-col">B</td><td class="recipe-col">Polymer Resin</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Crude_Oil.png" class="sub" alt="Crude Oil" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Polymer_Resin.png" class="product" alt="Polymer Resin" /></td></tr>
+                    <tr><td class="tier-col">B</td><td class="recipe-col">Adhered Iron Plate</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Iron_Plate.png" class="sub" alt="Iron Plate" /> <img src="https://satisfactory.wiki.gg/images/Rubber.png" class="sub" alt="Rubber" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Reinforced_Iron_Plate.png" class="product" alt="Reinforced Iron Plate" /></td></tr>
+                    <tr><td class="tier-col">B</td><td class="recipe-col">Stitched Iron Plate</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Iron_Plate.png" class="sub" alt="Iron Plate" /> <img src="https://satisfactory.wiki.gg/images/Wire.png" class="sub" alt="Wire" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Reinforced_Iron_Plate.png" class="product" alt="Reinforced Iron Plate" /></td></tr>
+                    <tr><td class="tier-col">B</td><td class="recipe-col">Flexible Framework</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Modular_Frame.png" class="sub" alt="Modular Frame" /> <img src="https://satisfactory.wiki.gg/images/Steel_Beam.png" class="sub" alt="Steel Beam" /> <img src="https://satisfactory.wiki.gg/images/Rubber.png" class="sub" alt="Rubber" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Modular_Frame.png" class="product" alt="Modular Frame" /></td></tr>
+                    <tr><td class="tier-col">C</td><td class="recipe-col">Coated Iron Plate</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Iron_Ingot.png" class="sub" alt="Iron Ingot" /> <img src="https://satisfactory.wiki.gg/images/Plastic.png" class="sub" alt="Plastic" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Iron_Plate.png" class="product" alt="Iron Plate" /></td></tr>
+                    <tr><td class="tier-col">C</td><td class="recipe-col">Recycled Plastic</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Rubber.png" class="sub" alt="Rubber" /> <img src="https://satisfactory.wiki.gg/images/Fuel.png" class="sub" alt="Fuel" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Plastic.png" class="product" alt="Plastic" /></td></tr>
+                    <tr><td class="tier-col">C</td><td class="recipe-col">Recycled Rubber</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Plastic.png" class="sub" alt="Plastic" /> <img src="https://satisfactory.wiki.gg/images/Fuel.png" class="sub" alt="Fuel" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Rubber.png" class="product" alt="Rubber" /></td></tr>
+                    <tr><td class="tier-col">D</td><td class="recipe-col">Caterium Computer</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Circuit_Board.png" class="sub" alt="Circuit Board" /> <img src="https://satisfactory.wiki.gg/images/Quickwire.png" class="sub" alt="Quickwire" /> <img src="https://satisfactory.wiki.gg/images/Rubber.png" class="sub" alt="Rubber" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Computer.png" class="product" alt="Computer" /></td></tr>
+                    <tr><td class="tier-col">D</td><td class="recipe-col">Insulated Cable</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Wire.png" class="sub" alt="Wire" /> <img src="https://satisfactory.wiki.gg/images/Rubber.png" class="sub" alt="Rubber" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Cable.png" class="product" alt="Cable" /></td></tr>
+                    <tr><td class="tier-col">D</td><td class="recipe-col">Rubber Concrete</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Limestone.png" class="sub" alt="Limestone" /> <img src="https://satisfactory.wiki.gg/images/Rubber.png" class="sub" alt="Rubber" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Concrete.png" class="product" alt="Concrete" /></td></tr>
+                    <tr><td class="tier-col">D</td><td class="recipe-col">Heavy Flexible Frame</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Modular_Frame.png" class="sub" alt="Modular Frame" /> <img src="https://satisfactory.wiki.gg/images/Encased_Industrial_Beam.png" class="sub" alt="Encased Industrial Beam" /> <img src="https://satisfactory.wiki.gg/images/Rubber.png" class="sub" alt="Rubber" /> <img src="https://satisfactory.wiki.gg/images/Screws.png" class="sub" alt="Screw" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Heavy_Modular_Frame.png" class="product" alt="Heavy Modular Frame" /></td></tr>
+                    <tr><td class="tier-col">F</td><td class="recipe-col">Automated Miner</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Steel_Pipe.png" class="sub" alt="Steel Pipe" /> <img src="https://satisfactory.wiki.gg/images/Iron_Plate.png" class="sub" alt="Iron Plate" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Portable_Miner.png" class="product" alt="Portable Miner" /></td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div>
+            <h2>Table 3: Milestone 7-9 (Late Game: Aluminum and Nuclear)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th class="tier-col">Tier</th>
+                        <th class="recipe-col">Alternate Recipes</th>
+                        <th class="sub-col">Sub Products</th>
+                        <th class="icon-col">Product</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="tier-col">S</td><td class="recipe-col">Sloppy Alumina</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Bauxite.png" class="sub" alt="Bauxite" /> <img src="https://satisfactory.wiki.gg/images/Water.png" class="sub" alt="Water" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Alumina_Solution.png" class="product" alt="Alumina Solution" /></td></tr>
+                    <tr><td class="tier-col">S</td><td class="recipe-col">Uranium Fuel Unit</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Encased_Uranium_Cell.png" class="sub" alt="Encased Uranium Cell" /> <img src="https://satisfactory.wiki.gg/images/Electromagnetic_Control_Rod.png" class="sub" alt="Electromagnetic Control Rod" /> <img src="https://satisfactory.wiki.gg/images/Crystal_Oscillator.png" class="sub" alt="Crystal Oscillator" /> <img src="https://satisfactory.wiki.gg/images/Beacon.png" class="sub" alt="Beacon" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Uranium_Fuel_Rod.png" class="product" alt="Uranium Fuel Rod" /></td></tr>
+                    <tr><td class="tier-col">A</td><td class="recipe-col">Pure Aluminum Ingot</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Aluminum_Scrap.png" class="sub" alt="Aluminum Scrap" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Aluminum_Ingot.png" class="product" alt="Aluminum Ingot" /></td></tr>
+                    <tr><td class="tier-col">A</td><td class="recipe-col">Infused Uranium Cell</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Uranium.png" class="sub" alt="Uranium" /> <img src="https://satisfactory.wiki.gg/images/Silica.png" class="sub" alt="Silica" /> <img src="https://satisfactory.wiki.gg/images/Sulfur.png" class="sub" alt="Sulfur" /> <img src="https://satisfactory.wiki.gg/images/Quickwire.png" class="sub" alt="Quickwire" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Encased_Uranium_Cell.png" class="product" alt="Encased Uranium Cell" /></td></tr>
+                    <tr><td class="tier-col">A</td><td class="recipe-col">Turbo Pressure Motor</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Motor.png" class="sub" alt="Motor" /> <img src="https://satisfactory.wiki.gg/images/Pressure_Conversion_Cube.png" class="sub" alt="Pressure Conversion Cube" /> <img src="https://satisfactory.wiki.gg/images/Packaged_Nitrogen_Gas.png" class="sub" alt="Packaged Nitrogen Gas" /> <img src="https://satisfactory.wiki.gg/images/Stator.png" class="sub" alt="Stator" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Turbo_Motor.png" class="product" alt="Turbo Motor" /></td></tr>
+                    <tr><td class="tier-col">A</td><td class="recipe-col">Oil-Based Diamonds</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Crude_Oil.png" class="sub" alt="Crude Oil" /> <img src="https://satisfactory.wiki.gg/images/Quickwire.png" class="sub" alt="Quickwire" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Diamonds.png" class="product" alt="Diamond" /></td></tr>
+                    <tr><td class="tier-col">A</td><td class="recipe-col">Turbo Diamonds</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Coal.png" class="sub" alt="Coal" /> <img src="https://satisfactory.wiki.gg/images/Packaged_Turbofuel.png" class="sub" alt="Packaged Turbofuel" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Diamonds.png" class="product" alt="Diamond" /></td></tr>
+                    <tr><td class="tier-col">B</td><td class="recipe-col">Electrode Aluminum Scrap</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Alumina_Solution.png" class="sub" alt="Alumina Solution" /> <img src="https://satisfactory.wiki.gg/images/Petroleum_Coke.png" class="sub" alt="Petroleum Coke" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Aluminum_Scrap.png" class="product" alt="Aluminum Scrap" /></td></tr>
+                    <tr><td class="tier-col">B</td><td class="recipe-col">Radio Control System</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Crystal_Oscillator.png" class="sub" alt="Crystal Oscillator" /> <img src="https://satisfactory.wiki.gg/images/Circuit_Board.png" class="sub" alt="Circuit Board" /> <img src="https://satisfactory.wiki.gg/images/Aluminum_Casing.png" class="sub" alt="Aluminum Casing" /> <img src="https://satisfactory.wiki.gg/images/Rubber.png" class="sub" alt="Rubber" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Radio_Control_Unit.png" class="product" alt="Radio Control Unit" /></td></tr>
+                    <tr><td class="tier-col">B</td><td class="recipe-col">Heat Exchanger</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Aluminum_Casing.png" class="sub" alt="Aluminum Casing" /> <img src="https://satisfactory.wiki.gg/images/Rubber.png" class="sub" alt="Rubber" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Heat_Sink.png" class="product" alt="Heat Sink" /></td></tr>
+                    <tr><td class="tier-col">B</td><td class="recipe-col">Aluminum Beam</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Aluminum_Ingot.png" class="sub" alt="Aluminum Ingot" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Steel_Beam.png" class="product" alt="Steel Beam" /></td></tr>
+                    <tr><td class="tier-col">C</td><td class="recipe-col">Electric Motor</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Electromagnetic_Control_Rod.png" class="sub" alt="Electromagnetic Control Rod" /> <img src="https://satisfactory.wiki.gg/images/Rotor.png" class="sub" alt="Rotor" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Motor.png" class="product" alt="Motor" /></td></tr>
+                    <tr><td class="tier-col">C</td><td class="recipe-col">Turbo Electric Motor</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Motor.png" class="sub" alt="Motor" /> <img src="https://satisfactory.wiki.gg/images/Radio_Control_Unit.png" class="sub" alt="Radio Control Unit" /> <img src="https://satisfactory.wiki.gg/images/Electromagnetic_Control_Rod.png" class="sub" alt="Electromagnetic Control Rod" /> <img src="https://satisfactory.wiki.gg/images/Rotor.png" class="sub" alt="Rotor" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Turbo_Motor.png" class="product" alt="Turbo Motor" /></td></tr>
+                    <tr><td class="tier-col">C</td><td class="recipe-col">Electromagnetic Connection Rod</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Stator.png" class="sub" alt="Stator" /> <img src="https://satisfactory.wiki.gg/images/High-Speed_Connector.png" class="sub" alt="High-Speed Connector" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Electromagnetic_Control_Rod.png" class="product" alt="Electromagnetic Control Rod" /></td></tr>
+                    <tr><td class="tier-col">C</td><td class="recipe-col">Heat-Fused Frame</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Heavy_Modular_Frame.png" class="sub" alt="Heavy Modular Frame" /> <img src="https://satisfactory.wiki.gg/images/Aluminum_Ingot.png" class="sub" alt="Aluminum Ingot" /> <img src="https://satisfactory.wiki.gg/images/Nitric_Acid.png" class="sub" alt="Nitric Acid" /> <img src="https://satisfactory.wiki.gg/images/Fuel.png" class="sub" alt="Fuel" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Fused_Modular_Frame.png" class="product" alt="Fused Modular Frame" /></td></tr>
+					<tr><td class="tier-col">C</td><td class="recipe-col">Fertile Uranium</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Uranium.png" class="sub" alt="Uranium" /> <img src="https://satisfactory.wiki.gg/images/Uranium_Waste.png" class="sub" alt="Uranium Waste" /> <img src="https://satisfactory.wiki.gg/images/Nitric_Acid.png" class="sub" alt="Nitric Acid" /> <img src="https://satisfactory.wiki.gg/images/Sulfuric_Acid.png" class="sub" alt="Sulfuric Acid" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Non-Fissile_Uranium.png" class="product" alt="Non-Fissile Uranium" /></td></tr>
+                    <tr><td class="tier-col">D</td><td class="recipe-col">Cooling Device</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Heat_Sink.png" class="sub" alt="Heat Sink" /> <img src="https://satisfactory.wiki.gg/images/Motor.png" class="sub" alt="Motor" /> <img src="https://satisfactory.wiki.gg/images/Nitrogen_Gas.png" class="sub" alt="Nitrogen Gas" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Cooling_System.png" class="product" alt="Cooling System" /></td></tr>
+                    <tr><td class="tier-col">D</td><td class="recipe-col">Super-State Computer</td><td class="sub-col"><img src="https://satisfactory.wiki.gg/images/Computer.png" class="sub" alt="Computer" /> <img src="https://satisfactory.wiki.gg/images/Electromagnetic_Control_Rod.png" class="sub" alt="Electromagnetic Control Rod" /> <img src="https://satisfactory.wiki.gg/images/Battery.png" class="sub" alt="Battery" /> <img src="https://satisfactory.wiki.gg/images/Wire.png" class="sub" alt="Wire" /></td><td class="icon-col"><img src="https://satisfactory.wiki.gg/images/Supercomputer.png" class="product" alt="Supercomputer" /></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+	    <h1>Page created by&nbsp;&nbsp;<img src="https://cdn-icons-png.flaticon.com/128/5968/5968756.png" width="32" height="32" />&nbsp;DEXUS#0642</h1>
+		<h1>Sources from Steam forums and Reddit discussions</h1>
+</body>
+</html>
